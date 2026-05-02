@@ -1,4 +1,4 @@
-# AutoScale AI
+# Myelon AI
 
 > AI automation agency building n8n-based agents for clinics and businesses in the Spanish-speaking market.
 
